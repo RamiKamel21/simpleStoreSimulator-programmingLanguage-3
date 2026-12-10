@@ -12,6 +12,7 @@
     <Compile Include="Checkout.fs" />
     <Compile Include="CatalogPanel.fs" />
     <Compile Include="CartPanel.fs" />
+    <Compile Include="StoreGUI.fs" />
     <Compile Include="Program.fs" />
   </ItemGroup>
 
